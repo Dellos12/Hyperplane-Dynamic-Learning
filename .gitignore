@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Binários e Snapshots (Dados locais)
+core_brain/models/*.bin
+*.bin
+learned_model.bin
+snapshot_anchor.bin
+
+# openFrameworks / C++
+visualizer_of/bin/
+visualizer_of/obj/
+visualizer_of/*.vcxproj
+visualizer_of/*.user
+visualizer_of/*.sln
+
+# OS
+.DS_Store
